@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextStep - Advanced Job Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Next<span>Step</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Find Jobs</a></li>
+            <li><a href="#">Companies</a></li>
+            <li><a href="#">Career Advice</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="btn-login">Log In</button>
+            <button class="btn-post">Post a Job</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Find your dream job today</h1>
+        <p>Discover thousands of job opportunities matching your skills.</p>
+        
+        <div class="search-container">
+            <div class="input-wrapper">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-keyword" placeholder="Job title, keyword, or company">
+            </div>
+            <div class="input-wrapper">
+                <i class="fas fa-map-marker-alt"></i>
+                <input type="text" id="search-location" placeholder="City or 'Remote'">
+            </div>
+            <button id="search-btn" class="btn-primary">Search Jobs</button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="filters">
+            <h3>Filters</h3>
+            
+            <div class="filter-group">
+                <h4>Job Type</h4>
+                <label><input type="checkbox" class="type-filter" value="Full-Time"> Full-Time</label>
+                <label><input type="checkbox" class="type-filter" value="Part-Time"> Part-Time</label>
+                <label><input type="checkbox" class="type-filter" value="Contract"> Contract</label>
+                <label><input type="checkbox" class="type-filter" value="Internship"> Internship</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Experience Level</h4>
+                <label><input type="checkbox"> Entry Level</label>
+                <label><input type="checkbox"> Mid Level</label>
+                <label><input type="checkbox"> Senior Level</label>
+            </div>
+        </aside>
+
+        <main class="job-listings">
+            <div class="listing-header">
+                <h2 id="job-count">Showing all jobs</h2>
+                <select class="sort-select">
+                    <option>Sort by: Relevant</option>
+                    <option>Sort by: Recent</option>
+                    <option>Sort by: Salary</option>
+                </select>
+            </div>
+
+            <div id="jobs-container"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
